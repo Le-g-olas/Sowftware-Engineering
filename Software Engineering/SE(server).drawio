@@ -1,0 +1,535 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36" version="28.2.7">
+  <diagram id="BqUDOmSqttU_5MtBf5lO" name="Page-1">
+    <mxGraphModel dx="1795" dy="1940" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="uCD7S4T1DuqamWbZOV55-2" value="Клієнтська частина" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;" vertex="1" parent="1">
+          <mxGeometry x="270.01" y="550" width="30" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="uCD7S4T1DuqamWbZOV55-4" value="" style="endArrow=classic;html=1;rounded=0;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="284.44" y="640" as="sourcePoint" />
+            <mxPoint x="284.44" y="680" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="uCD7S4T1DuqamWbZOV55-5" value="Обробка заявки на ремонт" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="225" y="690" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="uCD7S4T1DuqamWbZOV55-6" value="" style="endArrow=classic;html=1;rounded=0;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="284.44" y="760" as="sourcePoint" />
+            <mxPoint x="284.44" y="800" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="uCD7S4T1DuqamWbZOV55-7" value="Перевірка наявності клієнта в базі" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="225" y="810" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="uCD7S4T1DuqamWbZOV55-8" value="Клієнт відсутній" style="rhombus;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="245" y="930" width="80" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="uCD7S4T1DuqamWbZOV55-9" value="" style="endArrow=classic;html=1;rounded=0;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="284.33" y="880" as="sourcePoint" />
+            <mxPoint x="284.33" y="920" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="uCD7S4T1DuqamWbZOV55-14" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" edge="1" parent="1" source="uCD7S4T1DuqamWbZOV55-10">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="340" y="1230" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="380" y="1100" />
+              <mxPoint x="380" y="1230" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="uCD7S4T1DuqamWbZOV55-16" value="Ні" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" vertex="1" connectable="0" parent="uCD7S4T1DuqamWbZOV55-14">
+          <mxGeometry x="-0.1657" y="1" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="uCD7S4T1DuqamWbZOV55-10" value="Створення нового профілю клієнта" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="225" y="1070" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="uCD7S4T1DuqamWbZOV55-11" value="" style="endArrow=classic;html=1;rounded=0;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="284.33" y="1020" as="sourcePoint" />
+            <mxPoint x="284.33" y="1060" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="uCD7S4T1DuqamWbZOV55-12" value="" style="rhombus;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="245" y="1190" width="80" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="uCD7S4T1DuqamWbZOV55-13" value="" style="endArrow=classic;html=1;rounded=0;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="284.33" y="1140" as="sourcePoint" />
+            <mxPoint x="284.33" y="1180" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="uCD7S4T1DuqamWbZOV55-15" value="Так" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" vertex="1" connectable="0" parent="uCD7S4T1DuqamWbZOV55-13">
+          <mxGeometry x="-0.4713" y="1" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="uCD7S4T1DuqamWbZOV55-17" value="" style="endArrow=classic;html=1;rounded=0;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="284.33" y="1280" as="sourcePoint" />
+            <mxPoint x="284.33" y="1320" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="uCD7S4T1DuqamWbZOV55-18" value="Фіксація данних автомобіля" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="225" y="1330" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="uCD7S4T1DuqamWbZOV55-19" value="" style="endArrow=classic;html=1;rounded=0;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="284.23" y="1400" as="sourcePoint" />
+            <mxPoint x="284.23" y="1440" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="uCD7S4T1DuqamWbZOV55-20" value="Вибір послуг та дати/часу" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="225" y="1450" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="uCD7S4T1DuqamWbZOV55-21" value="" style="endArrow=classic;html=1;rounded=0;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="284.63" y="1520" as="sourcePoint" />
+            <mxPoint x="284.63" y="1560" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="uCD7S4T1DuqamWbZOV55-22" value="Бронювання часу майстра" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="225" y="1570" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="uCD7S4T1DuqamWbZOV55-23" value="" style="endArrow=classic;html=1;rounded=0;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="284.23" y="1640" as="sourcePoint" />
+            <mxPoint x="284.23" y="1680" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="uCD7S4T1DuqamWbZOV55-24" value="Надсилання підтвередження запису клієнта" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="225" y="1690" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="uCD7S4T1DuqamWbZOV55-25" value="" style="endArrow=classic;html=1;rounded=0;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="284.63" y="1760" as="sourcePoint" />
+            <mxPoint x="284.63" y="1800" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="uCD7S4T1DuqamWbZOV55-26" value="Витяг даних про поточне замовлення" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="225" y="1810" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="uCD7S4T1DuqamWbZOV55-27" value="" style="endArrow=classic;html=1;rounded=0;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="284.23" y="1880" as="sourcePoint" />
+            <mxPoint x="284.23" y="1920" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="uCD7S4T1DuqamWbZOV55-28" value="Введення результатів огляду та діагностики" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="225" y="1930" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="uCD7S4T1DuqamWbZOV55-29" value="" style="endArrow=classic;html=1;rounded=0;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="284.63" y="2000" as="sourcePoint" />
+            <mxPoint x="284.63" y="2040" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="uCD7S4T1DuqamWbZOV55-30" value="Визначення необхідних робіт" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="225" y="2050" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="uCD7S4T1DuqamWbZOV55-31" value="" style="endArrow=classic;html=1;rounded=0;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="284.23" y="2120" as="sourcePoint" />
+            <mxPoint x="284.23" y="2160" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="uCD7S4T1DuqamWbZOV55-32" value="Підбір необхідних запчастин" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="225" y="2170" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="uCD7S4T1DuqamWbZOV55-33" value="" style="endArrow=classic;html=1;rounded=0;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="284.63" y="2240" as="sourcePoint" />
+            <mxPoint x="284.63" y="2280" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="uCD7S4T1DuqamWbZOV55-34" value="Формування попередньої вартості ремонту" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="225" y="2290" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="uCD7S4T1DuqamWbZOV55-35" value="" style="endArrow=classic;html=1;rounded=0;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="284.63" y="2360" as="sourcePoint" />
+            <mxPoint x="284.63" y="2400" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="uCD7S4T1DuqamWbZOV55-36" value="Узгодження вартості з клієнтом" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="225" y="2410" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="uCD7S4T1DuqamWbZOV55-37" value="" style="endArrow=classic;html=1;rounded=0;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="284.63" y="2480" as="sourcePoint" />
+            <mxPoint x="284.63" y="2520" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="uCD7S4T1DuqamWbZOV55-41" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="uCD7S4T1DuqamWbZOV55-38" target="uCD7S4T1DuqamWbZOV55-39">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="uCD7S4T1DuqamWbZOV55-42" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="uCD7S4T1DuqamWbZOV55-38" target="uCD7S4T1DuqamWbZOV55-40">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="uCD7S4T1DuqamWbZOV55-38" value="Клієнт&lt;div&gt;&amp;nbsp;згоден?&lt;/div&gt;" style="rhombus;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="245" y="2530" width="80" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="uCD7S4T1DuqamWbZOV55-51" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="uCD7S4T1DuqamWbZOV55-39" target="uCD7S4T1DuqamWbZOV55-49">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="165" y="2680" />
+              <mxPoint x="285" y="2680" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="uCD7S4T1DuqamWbZOV55-39" value="Продовження ремонту" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="105" y="2610" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="uCD7S4T1DuqamWbZOV55-40" value="Закриття заявки/Узгодження нових умов" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="345" y="2610" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="uCD7S4T1DuqamWbZOV55-43" value="" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;" vertex="1" parent="1">
+          <mxGeometry x="383.96" y="2730" width="42.08502024291498" height="42.08502024291498" as="geometry" />
+        </mxCell>
+        <mxCell id="uCD7S4T1DuqamWbZOV55-44" value="" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=#000000;fontColor=#FFFFFF;strokeColor=none;" vertex="1" parent="1">
+          <mxGeometry x="391.85440476190473" y="2737.894" width="26.303137651821856" height="26.303137651821856" as="geometry" />
+        </mxCell>
+        <mxCell id="uCD7S4T1DuqamWbZOV55-46" value="" style="endArrow=classic;html=1;rounded=0;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="404.67" y="2680" as="sourcePoint" />
+            <mxPoint x="404.67" y="2720" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="uCD7S4T1DuqamWbZOV55-49" value="Створення фінального рахунку" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="225" y="2772.09" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="uCD7S4T1DuqamWbZOV55-52" value="" style="endArrow=classic;html=1;rounded=0;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="284.5" y="2840" as="sourcePoint" />
+            <mxPoint x="284.5" y="2880" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="uCD7S4T1DuqamWbZOV55-53" value="Фіксація типу оплати" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="225" y="2890" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="uCD7S4T1DuqamWbZOV55-54" value="" style="endArrow=classic;html=1;rounded=0;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="284.5" y="2960" as="sourcePoint" />
+            <mxPoint x="284.5" y="3000" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="uCD7S4T1DuqamWbZOV55-55" value="Обробка та підтвердження транзакції" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="225" y="3010" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="uCD7S4T1DuqamWbZOV55-56" value="" style="endArrow=classic;html=1;rounded=0;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="284.5" y="3080" as="sourcePoint" />
+            <mxPoint x="284.5" y="3120" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="uCD7S4T1DuqamWbZOV55-57" value="Надсилання чека та акта виконаних робіт" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="225" y="3130" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="uCD7S4T1DuqamWbZOV55-58" value="" style="endArrow=classic;html=1;rounded=0;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="284.5" y="3200" as="sourcePoint" />
+            <mxPoint x="284.5" y="3240" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="uCD7S4T1DuqamWbZOV55-59" value="Генерування та експорт фінансового звіту" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="225" y="3250" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="uCD7S4T1DuqamWbZOV55-60" value="" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;" vertex="1" parent="1">
+          <mxGeometry x="263.96" y="3370" width="42.08502024291498" height="42.08502024291498" as="geometry" />
+        </mxCell>
+        <mxCell id="uCD7S4T1DuqamWbZOV55-61" value="" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=#000000;fontColor=#FFFFFF;strokeColor=none;" vertex="1" parent="1">
+          <mxGeometry x="271.85440476190473" y="3377.894" width="26.303137651821856" height="26.303137651821856" as="geometry" />
+        </mxCell>
+        <mxCell id="uCD7S4T1DuqamWbZOV55-62" value="" style="endArrow=classic;html=1;rounded=0;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="284.67" y="3320" as="sourcePoint" />
+            <mxPoint x="284.67" y="3360" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="uCD7S4T1DuqamWbZOV55-65" value="Сервер" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="90" y="640" width="60" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="uCD7S4T1DuqamWbZOV55-66" value="Клієнтська частина" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;" vertex="1" parent="1">
+          <mxGeometry x="825.01" y="1030" width="30" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="uCD7S4T1DuqamWbZOV55-67" value="" style="endArrow=classic;html=1;rounded=0;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="839.44" y="1120" as="sourcePoint" />
+            <mxPoint x="839.44" y="1160" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="uCD7S4T1DuqamWbZOV55-68" value="Обробка заявки на ремонт" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="780" y="1170" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="uCD7S4T1DuqamWbZOV55-69" value="" style="endArrow=classic;html=1;rounded=0;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="839.44" y="1240" as="sourcePoint" />
+            <mxPoint x="839.44" y="1280" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="uCD7S4T1DuqamWbZOV55-70" value="Перевірка наявності клієнта в базі" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="780" y="1290" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="uCD7S4T1DuqamWbZOV55-71" value="Клієнт відсутній" style="rhombus;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="800" y="1410" width="80" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="uCD7S4T1DuqamWbZOV55-72" value="" style="endArrow=classic;html=1;rounded=0;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="839.3299999999999" y="1360" as="sourcePoint" />
+            <mxPoint x="839.3299999999999" y="1400" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="uCD7S4T1DuqamWbZOV55-73" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" edge="1" parent="1" source="uCD7S4T1DuqamWbZOV55-75">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="895" y="1710" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="935" y="1580" />
+              <mxPoint x="935" y="1710" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="uCD7S4T1DuqamWbZOV55-74" value="Ні" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" vertex="1" connectable="0" parent="uCD7S4T1DuqamWbZOV55-73">
+          <mxGeometry x="-0.1657" y="1" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="uCD7S4T1DuqamWbZOV55-75" value="Створення нового профілю клієнта" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="780" y="1550" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="uCD7S4T1DuqamWbZOV55-76" value="" style="endArrow=classic;html=1;rounded=0;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="839.3299999999999" y="1500" as="sourcePoint" />
+            <mxPoint x="839.3299999999999" y="1540" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="uCD7S4T1DuqamWbZOV55-77" value="" style="rhombus;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="800" y="1670" width="80" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="uCD7S4T1DuqamWbZOV55-78" value="" style="endArrow=classic;html=1;rounded=0;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="839.3299999999999" y="1620" as="sourcePoint" />
+            <mxPoint x="839.3299999999999" y="1660" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="uCD7S4T1DuqamWbZOV55-79" value="Так" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" vertex="1" connectable="0" parent="uCD7S4T1DuqamWbZOV55-78">
+          <mxGeometry x="-0.4713" y="1" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="uCD7S4T1DuqamWbZOV55-80" value="" style="endArrow=classic;html=1;rounded=0;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="839.3299999999999" y="1760" as="sourcePoint" />
+            <mxPoint x="839.3299999999999" y="1800" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="uCD7S4T1DuqamWbZOV55-81" value="Фіксація данних автомобіля" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="780" y="1810" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="uCD7S4T1DuqamWbZOV55-82" value="" style="endArrow=classic;html=1;rounded=0;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="839.23" y="1880" as="sourcePoint" />
+            <mxPoint x="839.23" y="1920" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="uCD7S4T1DuqamWbZOV55-83" value="Вибір послуг та дати/часу" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="780" y="1930" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="uCD7S4T1DuqamWbZOV55-84" value="" style="endArrow=classic;html=1;rounded=0;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="839.63" y="2000" as="sourcePoint" />
+            <mxPoint x="839.63" y="2040" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="uCD7S4T1DuqamWbZOV55-85" value="Бронювання часу майстра" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="780" y="2050" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="uCD7S4T1DuqamWbZOV55-86" value="" style="endArrow=classic;html=1;rounded=0;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="839.23" y="2120" as="sourcePoint" />
+            <mxPoint x="839.23" y="2160" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="uCD7S4T1DuqamWbZOV55-87" value="Надсилання підтвередження запису клієнта" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="780" y="2170" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="uCD7S4T1DuqamWbZOV55-88" value="" style="endArrow=classic;html=1;rounded=0;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="839.63" y="2240" as="sourcePoint" />
+            <mxPoint x="839.63" y="2280" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="uCD7S4T1DuqamWbZOV55-89" value="Витяг даних про поточне замовлення" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="780" y="2290" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="uCD7S4T1DuqamWbZOV55-91" value="" style="endArrow=classic;html=1;rounded=0;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="839.17" y="2360" as="sourcePoint" />
+            <mxPoint x="839.17" y="2400" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="uCD7S4T1DuqamWbZOV55-92" value="" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="825.01" y="2410" width="30" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="uCD7S4T1DuqamWbZOV55-94" value="Введення результатів огляду та діагностики" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="1230" y="1090" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="uCD7S4T1DuqamWbZOV55-95" value="" style="endArrow=classic;html=1;rounded=0;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="1289.63" y="1160" as="sourcePoint" />
+            <mxPoint x="1289.63" y="1200" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="uCD7S4T1DuqamWbZOV55-96" value="Визначення необхідних робіт" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="1230" y="1210" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="uCD7S4T1DuqamWbZOV55-97" value="" style="endArrow=classic;html=1;rounded=0;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="1289.23" y="1280" as="sourcePoint" />
+            <mxPoint x="1289.23" y="1320" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="uCD7S4T1DuqamWbZOV55-98" value="Підбір необхідних запчастин" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="1230" y="1330" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="uCD7S4T1DuqamWbZOV55-99" value="" style="endArrow=classic;html=1;rounded=0;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="1289.63" y="1400" as="sourcePoint" />
+            <mxPoint x="1289.63" y="1440" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="uCD7S4T1DuqamWbZOV55-100" value="Формування попередньої вартості ремонту" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="1230" y="1450" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="uCD7S4T1DuqamWbZOV55-101" value="" style="endArrow=classic;html=1;rounded=0;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="1289.63" y="1520" as="sourcePoint" />
+            <mxPoint x="1289.63" y="1560" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="uCD7S4T1DuqamWbZOV55-102" value="Узгодження вартості з клієнтом" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="1230" y="1570" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="uCD7S4T1DuqamWbZOV55-103" value="" style="endArrow=classic;html=1;rounded=0;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="1289.63" y="1640" as="sourcePoint" />
+            <mxPoint x="1289.63" y="1680" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="uCD7S4T1DuqamWbZOV55-104" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="uCD7S4T1DuqamWbZOV55-106" target="uCD7S4T1DuqamWbZOV55-108">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="uCD7S4T1DuqamWbZOV55-105" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="uCD7S4T1DuqamWbZOV55-106" target="uCD7S4T1DuqamWbZOV55-109">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="uCD7S4T1DuqamWbZOV55-106" value="Клієнт&lt;div&gt;&amp;nbsp;згоден?&lt;/div&gt;" style="rhombus;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="1250" y="1690" width="80" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="uCD7S4T1DuqamWbZOV55-107" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="uCD7S4T1DuqamWbZOV55-108" target="uCD7S4T1DuqamWbZOV55-113">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1170" y="1840" />
+              <mxPoint x="1290" y="1840" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="uCD7S4T1DuqamWbZOV55-108" value="Продовження ремонту" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="1110" y="1770" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="uCD7S4T1DuqamWbZOV55-109" value="Закриття заявки/Узгодження нових умов" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="1350" y="1770" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="uCD7S4T1DuqamWbZOV55-110" value="" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;" vertex="1" parent="1">
+          <mxGeometry x="1388.96" y="1890" width="42.08502024291498" height="42.08502024291498" as="geometry" />
+        </mxCell>
+        <mxCell id="uCD7S4T1DuqamWbZOV55-111" value="" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=#000000;fontColor=#FFFFFF;strokeColor=none;" vertex="1" parent="1">
+          <mxGeometry x="1396.8544047619048" y="1897.8939999999998" width="26.303137651821856" height="26.303137651821856" as="geometry" />
+        </mxCell>
+        <mxCell id="uCD7S4T1DuqamWbZOV55-112" value="" style="endArrow=classic;html=1;rounded=0;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="1409.67" y="1840" as="sourcePoint" />
+            <mxPoint x="1409.67" y="1880" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="uCD7S4T1DuqamWbZOV55-113" value="Створення фінального рахунку" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="1230" y="1932.0900000000001" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="uCD7S4T1DuqamWbZOV55-114" value="" style="endArrow=classic;html=1;rounded=0;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="1289.5" y="2000" as="sourcePoint" />
+            <mxPoint x="1289.5" y="2040" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="uCD7S4T1DuqamWbZOV55-115" value="Фіксація типу оплати" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="1230" y="2050" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="uCD7S4T1DuqamWbZOV55-116" value="" style="endArrow=classic;html=1;rounded=0;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="1289.5" y="2120" as="sourcePoint" />
+            <mxPoint x="1289.5" y="2160" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="uCD7S4T1DuqamWbZOV55-117" value="Обробка та підтвердження транзакції" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="1230" y="2170" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="uCD7S4T1DuqamWbZOV55-118" value="" style="endArrow=classic;html=1;rounded=0;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="1289.5" y="2240" as="sourcePoint" />
+            <mxPoint x="1289.5" y="2280" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="uCD7S4T1DuqamWbZOV55-119" value="Надсилання чека та акта виконаних робіт" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="1230" y="2290" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="uCD7S4T1DuqamWbZOV55-120" value="" style="endArrow=classic;html=1;rounded=0;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="1289.5" y="2360" as="sourcePoint" />
+            <mxPoint x="1289.5" y="2400" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="uCD7S4T1DuqamWbZOV55-121" value="Генерування та експорт фінансового звіту" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="1230" y="2410" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="uCD7S4T1DuqamWbZOV55-122" value="" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;" vertex="1" parent="1">
+          <mxGeometry x="1268.96" y="2530" width="42.08502024291498" height="42.08502024291498" as="geometry" />
+        </mxCell>
+        <mxCell id="uCD7S4T1DuqamWbZOV55-123" value="" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=#000000;fontColor=#FFFFFF;strokeColor=none;" vertex="1" parent="1">
+          <mxGeometry x="1276.8544047619048" y="2537.894" width="26.303137651821856" height="26.303137651821856" as="geometry" />
+        </mxCell>
+        <mxCell id="uCD7S4T1DuqamWbZOV55-124" value="" style="endArrow=classic;html=1;rounded=0;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="1289.67" y="2480" as="sourcePoint" />
+            <mxPoint x="1289.67" y="2520" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="uCD7S4T1DuqamWbZOV55-125" value="" style="endArrow=classic;html=1;rounded=0;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="1289.62" y="1040" as="sourcePoint" />
+            <mxPoint x="1289.62" y="1080" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="uCD7S4T1DuqamWbZOV55-126" value="" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="1275" y="1000" width="30" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="uCD7S4T1DuqamWbZOV55-128" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="1080" y="980" width="420" height="1610" as="geometry" />
+        </mxCell>
+        <mxCell id="uCD7S4T1DuqamWbZOV55-130" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="730" y="1120" width="230" height="1340" as="geometry" />
+        </mxCell>
+        <mxCell id="uCD7S4T1DuqamWbZOV55-131" value="&amp;nbsp;Сервер" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="730" y="1120" width="60" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="uCD7S4T1DuqamWbZOV55-133" value="&amp;nbsp;Сервер" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="1080" y="980" width="60" height="30" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
